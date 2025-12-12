@@ -1,0 +1,135 @@
+/* Définition des variables de couleurs inspirées des tons modernes et clairs */
+:root {
+    --color-primary: #3498db; 
+    --color-secondary: #2ecc71; 
+    --color-background: #ecf0f1; 
+    --color-card-background: #ffffff; 
+    --color-text-dark: #2c3e50; 
+    --color-text-light: #7f8c8d; 
+    --color-border-light: #dfe6e9; 
+}
+
+/* Base et Typographie */
+body {
+    font-family: 'Inter', sans-serif; 
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-background);
+    color: var(--color-text-dark);
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+h1, h2 {
+    font-family: 'Raleway', sans-serif; 
+    font-weight: 700;
+    color: var(--color-text-dark);
+}
+
+/* En-tête (Header) */
+header {
+    background-color: var(--color-primary); 
+    color: white;
+    padding: 80px 0 50px 0; 
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 3.5em; 
+    margin-bottom: 10px;
+    color: white; 
+    font-weight: 700;
+}
+
+header h1 .fas { 
+    margin-right: 15px;
+    font-size: 0.9em;
+}
+
+header p {
+    font-size: 1.2em;
+    font-weight: 300;
+    margin-top: 0;
+    opacity: 0.9;
+}
+
+/* Conteneur principal de la FAQ */
+.faq-container {
+    max-width: 650px; /* <=== MODIFICATION CLÉ : Réduction de la largeur */
+    margin: 60px auto; 
+    padding: 0 25px;
+    display: grid; 
+    grid-template-columns: 1fr; /* Reste en une seule colonne */
+    gap: 25px; 
+}
+
+
+/* Style de chaque élément (carte FAQ) */
+.faq-item {
+    background-color: var(--color-card-background);
+    border-radius: 12px; 
+    padding: 20px 25px; /* <=== LÉGÈRE RÉDUCTION DU PADDING */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.faq-item:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Style de la question (h2) */
+.faq-item h2 {
+    font-size: 1.5em;
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: var(--color-primary); 
+    display: flex; 
+    align-items: center;
+}
+
+.faq-item h2 .fas { 
+    margin-right: 15px;
+    color: var(--color-primary); 
+    font-size: 1.2em;
+}
+
+/* Style de la réponse (p) */
+.faq-item p {
+    color: var(--color-text-light); 
+    margin-bottom: 0;
+    padding-left: 0; 
+}
+
+/* Pied de page (Footer) */
+footer {
+    text-align: center;
+    padding: 35px;
+    background-color: var(--color-text-dark); 
+    color: rgba(255, 255, 255, 0.7); 
+    margin-top: 70px; 
+    font-size: 0.9em;
+}
+
+/* La media query pour les 2 colonnes a été supprimée. */
+
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2.5em;
+    }
+    header p {
+        font-size: 1em;
+    }
+    .faq-container {
+        margin: 40px auto;
+        padding: 0 15px;
+    }
+    .faq-item {
+        padding: 25px;
+    }
+    .faq-item h2 {
+        font-size: 1.3em;
+    }
+}
